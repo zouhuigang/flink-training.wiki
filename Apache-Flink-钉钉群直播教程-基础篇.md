@@ -1,0 +1,1 @@
+[Apache Flink 钉钉群直播教程-基础篇](https://ververica.cn/developers/flink-training-course-basics/)
